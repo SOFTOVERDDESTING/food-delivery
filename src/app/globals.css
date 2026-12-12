@@ -1,8 +1,36 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Base colors */
+  --background: #F7F4ED;   /* кремовый фон */
+  --foreground: #292820;   /* тёмный графит */
+  /* Accent palette */
+  --color-olive: #687653;   /* оливковый */
+  --color-terra: #C4775B;    /* терракотовый */
+  --color-card: #EFEAE0;    /* фон карточек */
+  --color-bg: #F7F4ED;   /* alias for background */
+  --color-text: #292820;   /* alias for foreground */
+  --color-primary: #687653;   /* primary – olive */
+  --color-secondary: #C4775B;   /* secondary – terra */
+  --color-muted: #F0F0F0;   /* muted background */
+  --color-success: #28A745;   /* success – green */
+  --color-error: #C54343;   /* error – red */
+  --color-border: #CCCCCC;   /* border – light gray */
+}
+
+/* Dark theme overrides */
+[data-theme="dark"] {
+  --background: #171816;   /* dark background */
+  --foreground: #F2F0E9;   /* dark foreground */
+  --color-olive: #91A078;  /* olive accent */
+  --color-terra: #D08A68;  /* terra accent */
+  --color-card: #22231F;   /* card background */
+  --color-primary: #88C098;   /* primary – olive (dark) */
+  --color-secondary: #E58A73;   /* secondary – terra (dark) */
+  --color-muted: #2A2A2A;   /* muted background */
+  --color-success: #4CAF50;   /* success – green */
+  --color-error: #EF5350;   /* error – red */
+  --color-border: #444444;   /* border – dark gray */
 }
 
 @theme inline {
@@ -12,11 +40,10 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {

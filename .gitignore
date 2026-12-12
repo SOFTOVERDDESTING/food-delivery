@@ -33,9 +33,30 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# additional ignore rules
+/tmp/
+/reports/
+/test_*.ps1
+/download_*.ps1
+missing.json
+public/images/products/*.exe
+
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+/scripts/download_missing_images.ps1
+/copy_approved_images.ps1
+/count_keys.ps1
+/list_product_ids.ps1
+/scripts/_*
+/scripts/create_contact_sheet.py
+/scripts/download_unsplash_images.js
+/scripts/extract_products.js
+/scripts/fetch_unsplash_candidates*.ts
+/scripts/generate_*
+/scripts/get_missing_product_ids.js
+/scripts/list_all_products*.js
+/scripts/list_products_missing_images.js
